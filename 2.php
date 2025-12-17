@@ -1,5 +1,6 @@
 <?php
-function findPerfectNumbers(array $numbers): array {
+function findPerfectNumbers(array $numbers): array
+{
     $perfectNumbers = [];
     foreach ($numbers as $number) {
         if ($number > 1 && isPerfect($number)) {
@@ -8,7 +9,8 @@ function findPerfectNumbers(array $numbers): array {
     }
     return $perfectNumbers;
 }
-function isPerfect(int $num): bool {
+function isPerfect(int $num): bool
+{
     $sumOfDivisors = 0;
     for ($i = 1; $i <= $num / 2; $i++) {
         if ($num % $i === 0) {

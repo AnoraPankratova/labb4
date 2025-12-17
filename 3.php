@@ -1,5 +1,6 @@
 <?php
-function mostRecent(string $text): string {
+function mostRecent(string $text): string
+{
     if (strlen($text) > 1000) {
         throw new InvalidArgumentException('Текст не должен превышать 1000 символов.');
     }

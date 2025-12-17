@@ -1,5 +1,6 @@
 <?php
-function alphabeticalOrder(string $str): string {
+function alphabeticalOrder(string $str): string
+{
     $arr = str_split($str);
     sort($arr);
     return implode('', $arr);
